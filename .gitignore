@@ -38,7 +38,7 @@ android/.idea/
 android/local.properties
 android/captures/
 #google
-google-services.json
+google-services.json 
 # iOS
 ios/Pods/
 ios/*.xcworkspace
