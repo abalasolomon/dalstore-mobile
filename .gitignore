@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+.expo/
+
+# Production builds
+android/app/build/
+android/build/
+ios/build/
+android/
+# Generated files
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# React Native specific
+.expo-shared/
+
+# Android
+android/.gradle/
+android/.idea/
+android/local.properties
+android/captures/
+
+# iOS
+ios/Pods/
+ios/*.xcworkspace
+ios/*.xcodeproj/xcuserdata
